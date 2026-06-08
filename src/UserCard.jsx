@@ -13,6 +13,11 @@ function UserCard({ data }) {
 
                 </div>
                 <Card.Body style={{ height: "230px", overflowY: "auto" }}>
+                    <div className='d-flex justify-content-between align-items-center text-center'>
+
+                        <Card.Text>ID: {data.id}</Card.Text>
+                        <Card.Text>POST ID: {data.postId}</Card.Text>
+                    </div>
                     <Card.Title>{data.name}</Card.Title>
                     <Card.Text>{data.email}</Card.Text>
                     <Card.Text >
